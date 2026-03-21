@@ -1,0 +1,6 @@
+OrderedDictionary {
+	'Croquet64-3DTransform-Arrays.package' : #SquotCypressCodeSerializer,
+	'Croquet64-3DTransform-Vectors.package' : #SquotCypressCodeSerializer,
+	'Croquet64GL-Core.package' : #SquotCypressCodeSerializer,
+	'Croquet64GL-Pools.package' : #SquotCypressCodeSerializer
+}

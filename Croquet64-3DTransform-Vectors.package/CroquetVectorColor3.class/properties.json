@@ -1,0 +1,14 @@
+{
+	"category" : "Croquet64-3DTransform-Vectors",
+	"classinstvars" : [
+		 ],
+	"classvars" : [
+		 ],
+	"commentStamp" : "",
+	"instvars" : [
+		 ],
+	"name" : "CroquetVectorColor3",
+	"pools" : [
+		 ],
+	"super" : "CroquetVector",
+	"type" : "words" }

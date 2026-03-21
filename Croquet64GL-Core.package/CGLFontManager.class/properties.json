@@ -1,0 +1,16 @@
+{
+	"category" : "Croquet64GL-Core",
+	"classinstvars" : [
+		 ],
+	"classvars" : [
+		 ],
+	"commentStamp" : "<historical>",
+	"instvars" : [
+		"glx",
+		"fonts",
+		"charList" ],
+	"name" : "CGLFontManager",
+	"pools" : [
+		"CroquetGLConstants" ],
+	"super" : "Object",
+	"type" : "normal" }

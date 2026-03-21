@@ -1,0 +1,14 @@
+{
+	"category" : "Croquet64-3DTransform-Arrays",
+	"classinstvars" : [
+		 ],
+	"classvars" : [
+		 ],
+	"commentStamp" : "das 5/22/2005 15:23",
+	"instvars" : [
+		 ],
+	"name" : "CroquetVectorColor4Array",
+	"pools" : [
+		 ],
+	"super" : "CroquetVectorArray",
+	"type" : "words" }

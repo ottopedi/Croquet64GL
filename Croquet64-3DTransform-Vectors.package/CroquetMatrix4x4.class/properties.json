@@ -1,0 +1,15 @@
+{
+	"category" : "Croquet64-3DTransform-Vectors",
+	"classinstvars" : [
+		 ],
+	"classvars" : [
+		"IdentityMatrix",
+		"ZeroMatrix" ],
+	"commentStamp" : "<historical>",
+	"instvars" : [
+		 ],
+	"name" : "CroquetMatrix4x4",
+	"pools" : [
+		 ],
+	"super" : "CroquetVector",
+	"type" : "words" }

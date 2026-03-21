@@ -1,0 +1,14 @@
+{
+	"category" : "Croquet64-3DTransform-Arrays",
+	"classinstvars" : [
+		 ],
+	"classvars" : [
+		"ZeroVertex" ],
+	"commentStamp" : "<historical>",
+	"instvars" : [
+		 ],
+	"name" : "CroquetVector3Array",
+	"pools" : [
+		 ],
+	"super" : "CroquetVectorArray",
+	"type" : "words" }

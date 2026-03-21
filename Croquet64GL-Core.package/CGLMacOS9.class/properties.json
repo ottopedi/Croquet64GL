@@ -1,0 +1,14 @@
+{
+	"category" : "Croquet64GL-Core",
+	"classinstvars" : [
+		 ],
+	"classvars" : [
+		 ],
+	"commentStamp" : "<historical>",
+	"instvars" : [
+		 ],
+	"name" : "CGLMacOS9",
+	"pools" : [
+		 ],
+	"super" : "CGLMacOSX",
+	"type" : "normal" }

@@ -1,0 +1,16 @@
+{
+	"category" : "Croquet64GL-Core",
+	"classinstvars" : [
+		 ],
+	"classvars" : [
+		 ],
+	"commentStamp" : "",
+	"instvars" : [
+		"ogl",
+		"programObjects" ],
+	"name" : "CGLShaderManager",
+	"pools" : [
+		"CroquetGLConstants",
+		"CroquetGLExtConstants" ],
+	"super" : "Object",
+	"type" : "normal" }

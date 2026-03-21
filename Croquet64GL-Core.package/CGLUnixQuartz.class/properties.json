@@ -1,0 +1,14 @@
+{
+	"category" : "Croquet64GL-Core",
+	"classinstvars" : [
+		 ],
+	"classvars" : [
+		 ],
+	"commentStamp" : "<historical>",
+	"instvars" : [
+		 ],
+	"name" : "CGLUnixQuartz",
+	"pools" : [
+		 ],
+	"super" : "CroquetGL",
+	"type" : "normal" }

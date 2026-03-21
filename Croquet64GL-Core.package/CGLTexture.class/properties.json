@@ -1,0 +1,17 @@
+{
+	"category" : "Croquet64GL-Core",
+	"classinstvars" : [
+		 ],
+	"classvars" : [
+		 ],
+	"commentStamp" : "bf 5/29/2012 17:39",
+	"instvars" : [
+		"form",
+		"bMipmap",
+		"parameters",
+		"updateRect" ],
+	"name" : "CGLTexture",
+	"pools" : [
+		"CroquetGLConstants" ],
+	"super" : "Object",
+	"type" : "normal" }

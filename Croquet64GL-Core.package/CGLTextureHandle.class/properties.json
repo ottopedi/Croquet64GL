@@ -1,0 +1,20 @@
+{
+	"category" : "Croquet64GL-Core",
+	"classinstvars" : [
+		 ],
+	"classvars" : [
+		 ],
+	"commentStamp" : "<historical>",
+	"instvars" : [
+		"glID",
+		"objectID",
+		"target",
+		"timeStamp",
+		"scaledSize",
+		"bytesUsed",
+		"allocated" ],
+	"name" : "CGLTextureHandle",
+	"pools" : [
+		"CroquetGLConstants" ],
+	"super" : "Object",
+	"type" : "normal" }
